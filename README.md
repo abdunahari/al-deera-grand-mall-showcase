@@ -1,121 +1,107 @@
+
 <!-- ============================================= -->
 <!-- THE DEVELOPER — PREMIUM BLACK EDITION          -->
-<!-- AL DEERA GRAND MALL — PROJECT 003             -->
+<!-- AL DEERA GRAND MALL                           -->
+<!-- PROJECT SERIES / 003                          -->
 <!-- ============================================= -->
+
+
+<!-- 01 / THE COVER -->
 
 <p align="center">
   <img
-    src="./platform-preview.webp"
+    src="./01-cover.svg"
     width="100%"
-    alt="Al Deera Grand Mall Desktop and Mobile Experience"
+    alt="Al Deera Grand Mall"
   />
 </p>
 
-<p align="center">
-  <a href="https://deeragrandmall.com/">
-    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-C49A5A?style=for-the-badge&logo=googlechrome&logoColor=101012" alt="Live Website"/>
-  </a>
-  <img src="https://img.shields.io/badge/SOURCE%20CODE-PRIVATE-101012?style=for-the-badge&logo=github&logoColor=F4EFEC" alt="Source Code Private"/>
-  <img src="https://img.shields.io/badge/PROJECT%20SERIES-003-D51C60?style=for-the-badge&logoColor=FFFFFF" alt="Project Series 003"/>
-</p>
 
----
-
-# THE DEVELOPER / PROJECT SERIES 003
-
-## AL DEERA GRAND MALL
-
-**A premium shopping mall website experience built to present stores, dining, events, and entertainment in one modern digital destination.**
-
-Al Deera Grand Mall is a responsive mall platform designed to showcase the full visitor experience through a modern bilingual interface, category-based browsing, promotional sections, and an administrative dashboard for content management.
-
----
-
-## THE CONCEPT
-
-This project was created to give **Al Deera Grand Mall** a strong digital presence that reflects the real on-ground mall experience.
-
-The website focuses on:
-
-- Presenting the mall as a complete destination
-- Highlighting shopping, dining, events, and entertainment
-- Offering a responsive mobile-first browsing experience
-- Supporting both **Arabic** and **English**
-- Providing a clean admin structure for managing content and promotions
-
----
-
-## THE EXPERIENCE
-
-### Core Visitor Journey
-
-- Discover the mall through a premium landing page
-- Browse store categories and featured sections
-- Explore entertainment areas and events
-- Navigate dining and shopping experiences
-- Use the mobile-friendly interface for easy access anywhere
-
-### Main Showcase Areas
-
-- **Shopping Directory**
-- **Food Court / Dining**
-- **Events**
-- **Fun Zone / Entertainment**
-- **Category-based Store Sections**
-- **Promotional Highlights**
-
----
-
-## THE FEATURES
-
-- Responsive desktop and mobile design
-- Arabic / English interface support
-- Shopping category navigation
-- Dedicated pages for mall sections
-- Event and entertainment presentation
-- Promo and featured content management
-- Admin dashboard structure
-- Clean Laravel-based architecture
-
----
-
-## THE TECHNOLOGY
+<!-- WEBSITE PREVIEW -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,html,css,js,mysql,git,github" alt="Tech Stack"/>
+  <a href="https://deeragrandmall.com/"><img src="./platform-preview.webp" width="100%" alt="Al Deera Grand Mall Desktop and Mobile Experience"/></a>
 </p>
 
-### Stack Overview
 
-- **Laravel** — backend framework
-- **PHP** — application logic
-- **Blade** — templating engine
-- **HTML / CSS / JavaScript** — interface and interactions
-- **MySQL** — database layer
-- **Git & GitHub** — version control and publishing
-
----
-
-## THE PROJECT LINKS
+<!-- LIVE WEBSITE & SOURCE CODE -->
 
 <p align="center">
-  <a href="https://deeragrandmall.com/">
-    <img src="https://img.shields.io/badge/VISIT%20WEBSITE-D51C60?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Visit Website"/>
-  </a>
-  <a href="https://github.com/abdunahari">
-    <img src="https://img.shields.io/badge/DEVELOPER%20PROFILE-101012?style=for-the-badge&logo=github&logoColor=F4EFEC" alt="Developer Profile"/>
-  </a>
+  <a href="https://deeragrandmall.com/"><img src="https://img.shields.io/badge/LIVE_WEBSITE-D51C60?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF" alt="Live Website"/></a>
+  <img src="https://img.shields.io/badge/SOURCE_CODE-PRIVATE-101012?style=for-the-badge&amp;logo=github&amp;logoColor=F4EFEC" alt="Private Source Code"/>
 </p>
 
----
 
-## THE CONNECTION
+<!-- 02 / THE CONCEPT -->
 
-If you would like to explore more of my work, visit my GitHub profile:
+<p align="center">
+  <img
+    src="./02-overview.svg"
+    width="100%"
+    alt="The Concept"
+  />
+</p>
 
-- **GitHub Profile:** [abdunahari](https://github.com/abdunahari)
 
----
+<!-- 03 / THE FEATURES -->
+
+<p align="center">
+  <img
+    src="./03-features.svg"
+    width="100%"
+    alt="The Features"
+  />
+</p>
+
+
+<!-- 04 / THE TECHNOLOGY -->
+
+<p align="center">
+  <img
+    src="./04-technology.svg"
+    width="100%"
+    alt="The Technology"
+  />
+</p>
+
+
+<!-- TECHNOLOGY STACK ICONS -->
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="48" alt="Laravel"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" alt="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="48" alt="Vite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" alt="Git"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BLADE-101012?style=for-the-badge&amp;logo=laravel&amp;logoColor=D51C60" alt="Blade Templates"/>
+</p>
+
+
+<!-- 05 / THE CONNECTION -->
+
+<p align="center">
+  <img
+    src="./05-connection.svg"
+    width="100%"
+    alt="The Connection"
+  />
+</p>
+
+
+<!-- PROJECT LINKS -->
+
+<p align="center">
+  <a href="https://github.com/abdunahari"><img src="https://img.shields.io/badge/DEVELOPER_PROFILE-101012?style=for-the-badge&amp;logo=github&amp;logoColor=F4EFEC" alt="Developer Profile"/></a>
+  <a href="https://deeragrandmall.com/"><img src="https://img.shields.io/badge/VISIT_WEBSITE-D51C60?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF" alt="Visit Website"/></a>
+</p>
+
+
+<!-- MAGAZINE FOOTER -->
 
 <p align="center">
   <sub>
@@ -128,3 +114,8 @@ If you would like to explore more of my work, visit my GitHub profile:
     © 2026 Abdullah Al-Nahari
   </sub>
 </p>
+
+
+<!-- ============================================= -->
+<!-- END OF PROJECT EDITION 003                    -->
+<!-- ============================================= -->
